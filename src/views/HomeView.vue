@@ -107,8 +107,8 @@
       <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
         <div class="col-span-1 md:col-span-2 lg:col-span-1">
           <div class="flex items-center gap-2 mb-6 text-white">
-            <iconify-icon class="text-3xl" icon="logos:pwa"></iconify-icon>
-            <span class="text-2xl font-bold tracking-tight">智创未来<span class="text-blue-500">.</span></span>
+            <img class="h-10 w-auto" src="/img/a125a093322e4bbca4216e25485b7d39.png" alt="石家庄佳诚网络技术有限公司">
+            <span class="text-2xl font-bold tracking-tight">石家庄佳诚网络技术有限公司<span class="text-blue-500">.</span></span>
           </div>
           <p class="text-sm leading-relaxed mb-8 max-w-xs">
             Focused on enterprise-level digital transformation solutions, creating infinite possibilities through technology. Established in 2011, headquartered in Shanghai.
@@ -154,10 +154,22 @@
         </div>
       </div>
       <div class="max-w-7xl mx-auto px-4 mt-20 pt-8 border-t border-slate-800 text-xs flex flex-col md:flex-row justify-between items-center gap-4">
-        <p>© 2026 智创未来科技（上海）有限公司 All Rights Reserved. Shanghai ICP No. 12345678</p>
+        <p>© 2026 石家庄佳诚网络技术有限公司 All Rights Reserved. Shanghai ICP No. 12345678</p>
         <div class="flex gap-6">
           <a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
           <a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+        </div>
+      </div>
+      <!-- Footer Logo and Company Name -->
+      <div class="max-w-7xl mx-auto px-4 mt-12 mb-8">
+        <div class="flex flex-col items-center">
+          <div class="flex items-center gap-2 mb-4">
+            <img class="h-10 w-auto" src="/img/a125a093322e4bbca4216e25485b7d39.png" alt="石家庄佳诚网络技术有限公司">
+            <span class="text-2xl font-bold tracking-tight text-white">石家庄佳诚网络技术有限公司<span class="text-blue-600">.</span></span>
+          </div>
+          <p class="text-sm text-slate-400 text-center max-w-2xl">
+            Focused on enterprise-level digital transformation solutions, creating infinite possibilities through technology.
+          </p>
         </div>
       </div>
     </footer>

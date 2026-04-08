@@ -124,52 +124,63 @@
     </section>
     <!-- Footer -->
     <footer class="bg-slate-900 text-white py-16">
-      <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-8">
-        <div>
-          <h3 class="text-xl font-bold mb-4">智创未来科技</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">
-            Focused on the research and application of AI, cloud computing, and digital twin technologies, providing comprehensive digital transformation solutions for enterprises.
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="flex flex-col items-center mb-12">
+          <div class="flex items-center gap-2 mb-4">
+            <img class="h-10 w-auto" src="/img/a125a093322e4bbca4216e25485b7d39.png" alt="石家庄佳诚网络技术有限公司">
+            <span class="text-2xl font-bold tracking-tight text-white">石家庄佳诚网络技术有限公司<span class="text-blue-600">.</span></span>
+          </div>
+          <p class="text-sm text-slate-400 text-center max-w-2xl">
+            Focused on enterprise-level digital transformation solutions, creating infinite possibilities through technology.
           </p>
         </div>
-        <div>
-          <h4 class="font-bold mb-4">Quick Links</h4>
-          <ul class="space-y-2 text-slate-400 text-sm">
-            <li><a class="hover:text-white transition-colors" href="#">Home</a></li>
-            <li><a class="hover:text-white transition-colors" href="#">Solutions</a></li>
-            <li><a class="hover:text-white transition-colors" href="#">Case Studies</a></li>
-            <li><a class="hover:text-white transition-colors" href="#">About Us</a></li>
-            <li><a class="hover:text-white transition-colors" href="#">Contact Us</a></li>
-          </ul>
+        <div class="grid md:grid-cols-4 gap-8">
+          <div>
+            <h3 class="text-xl font-bold mb-4">石家庄佳诚网络技术有限公司</h3>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Focused on the research and application of AI, cloud computing, and digital twin technologies, providing comprehensive digital transformation solutions for enterprises.
+            </p>
+          </div>
+          <div>
+            <h4 class="font-bold mb-4">Quick Links</h4>
+            <ul class="space-y-2 text-slate-400 text-sm">
+              <li><a class="hover:text-white transition-colors" href="#">Home</a></li>
+              <li><a class="hover:text-white transition-colors" href="#">Solutions</a></li>
+              <li><a class="hover:text-white transition-colors" href="#">Case Studies</a></li>
+              <li><a class="hover:text-white transition-colors" href="#">About Us</a></li>
+              <li><a class="hover:text-white transition-colors" href="#">Contact Us</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold mb-4">Service Areas</h4>
+            <ul class="space-y-2 text-slate-400 text-sm">
+              <li><a class="hover:text-white transition-colors" href="#">AI Vision Perception</a></li>
+              <li><a class="hover:text-white transition-colors" href="#">Digital Twin</a></li>
+              <li><a class="hover:text-white transition-colors" href="#">Edge Computing</a></li>
+              <li><a class="hover:text-white transition-colors" href="#">Cloud-Native Architecture</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold mb-4">Contact</h4>
+            <ul class="space-y-2 text-slate-400 text-sm">
+              <li class="flex items-center gap-2">
+                <iconify-icon icon="lucide:map-pin"></iconify-icon>
+                <span>Zhangjiang Hi-Tech Park, Pudong New District, Shanghai</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <iconify-icon icon="lucide:phone"></iconify-icon>
+                <span>400-888-8888</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <iconify-icon icon="lucide:mail"></iconify-icon>
+                <span>contact@zhichuang.com</span>
+              </li>
+            </ul>
+          </div>
         </div>
-        <div>
-          <h4 class="font-bold mb-4">Service Areas</h4>
-          <ul class="space-y-2 text-slate-400 text-sm">
-            <li><a class="hover:text-white transition-colors" href="#">AI Vision Perception</a></li>
-            <li><a class="hover:text-white transition-colors" href="#">Digital Twin</a></li>
-            <li><a class="hover:text-white transition-colors" href="#">Edge Computing</a></li>
-            <li><a class="hover:text-white transition-colors" href="#">Cloud-Native Architecture</a></li>
-          </ul>
+        <div class="max-w-7xl mx-auto px-4 mt-12 pt-8 border-t border-slate-800 text-center text-slate-500 text-sm">
+          © 2026 石家庄佳诚网络技术有限公司. All Rights Reserved.
         </div>
-        <div>
-          <h4 class="font-bold mb-4">Contact</h4>
-          <ul class="space-y-2 text-slate-400 text-sm">
-            <li class="flex items-center gap-2">
-              <iconify-icon icon="lucide:map-pin"></iconify-icon>
-              <span>Zhangjiang Hi-Tech Park, Pudong New District, Shanghai</span>
-            </li>
-            <li class="flex items-center gap-2">
-              <iconify-icon icon="lucide:phone"></iconify-icon>
-              <span>400-888-8888</span>
-            </li>
-            <li class="flex items-center gap-2">
-              <iconify-icon icon="lucide:mail"></iconify-icon>
-              <span>contact@zhichuang.com</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-      <div class="max-w-7xl mx-auto px-4 mt-12 pt-8 border-t border-slate-800 text-center text-slate-500 text-sm">
-        © 2026 智创未来科技. All Rights Reserved.
       </div>
     </footer>
   </div>

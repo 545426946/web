@@ -149,8 +149,19 @@
     </section>
     <!-- Footer -->
     <footer class="bg-slate-900 text-slate-300 py-12 mt-24">
-      <div class="max-w-7xl mx-auto px-4 text-center">
-        <p class="text-sm font-medium">For more information about 智创未来, please <router-link class="text-blue-500 hover:underline" to="/contact">contact us</router-link></p>
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="flex flex-col items-center mb-8">
+          <div class="flex items-center gap-2 mb-4">
+            <img class="h-10 w-auto" src="/img/a125a093322e4bbca4216e25485b7d39.png" alt="石家庄佳诚网络技术有限公司">
+            <span class="text-2xl font-bold tracking-tight text-white">石家庄佳诚网络技术有限公司<span class="text-blue-600">.</span></span>
+          </div>
+          <p class="text-sm text-slate-400 text-center max-w-2xl">
+            Focused on enterprise-level digital transformation solutions, creating infinite possibilities through technology.
+          </p>
+        </div>
+        <div class="text-center">
+          <p class="text-sm font-medium">For more information about 石家庄佳诚网络技术有限公司, please <router-link class="text-blue-500 hover:underline" to="/contact">contact us</router-link></p>
+        </div>
       </div>
     </footer>
   </div>
