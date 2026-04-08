@@ -1,35 +1,35 @@
-// 模拟数据 - 用于后端未连接时的回退数据
+// Mock Data - Fallback data when backend is not connected
 export const mockData = {
   home: {
     stats: [
-      { value: '15+', label: '行业深耕年限' },
-      { value: '500+', label: '成功交付项目' },
-      { value: '120+', label: '核心软著专利' },
-      { value: '30+', label: '覆盖全球城市' }
+      { value: '15+', label: 'Years in Industry' },
+      { value: '500+', label: 'Successful Projects' },
+      { value: '120+', label: 'Core Software Patents' },
+      { value: '30+', label: 'Global Cities Covered' }
     ],
     capabilities: [
       {
         icon: 'hugeicons:ai-cloud',
-        title: 'AI 视觉算法',
-        description: '基于深度学习的高性能计算机视觉方案，支持实时目标检测、多目标跟踪及复杂场景识别。',
+        title: 'AI Vision Algorithm',
+        description: 'High-performance computer vision solution based on deep learning, supporting real-time object detection, multi-object tracking, and complex scene recognition.',
         color: 'blue'
       },
       {
         icon: 'hugeicons:cube-01',
-        title: '数字孪生系统',
-        description: '融合UE5渲染引擎与实时IoT数据，构建厘米级精度的数字化三维空间模型，实现可视化监控。',
+        title: 'Digital Twin System',
+        description: 'Integrating UE5 rendering engine with real-time IoT data to build centimeter-level precision digital 3D spatial models for visual monitoring.',
         color: 'indigo'
       },
       {
         icon: 'hugeicons:cloud-server',
-        title: '云原生架构',
-        description: '采用微服务、容器化及DevOps流程，为企业应用提供高可用、弹性伸缩的底层技术支撑。',
+        title: 'Cloud-Native Architecture',
+        description: 'Adopting microservices, containerization, and DevOps processes to provide highly available, elastic-scaling underlying technical support for enterprise applications.',
         color: 'cyan'
       },
       {
         icon: 'hugeicons:factory',
-        title: '工业互联网',
-        description: '打通生产现场与管理端，通过数据分析优化生产流程，降低企业运营成本，提升效率。',
+        title: 'Industrial Internet',
+        description: 'Connecting production sites with management terminals, optimizing production processes through data analysis, reducing enterprise operating costs, and improving efficiency.',
         color: 'emerald'
       }
     ]
@@ -39,37 +39,37 @@ export const mockData = {
     solutions: [
       {
         id: 1,
-        title: 'AI 视觉感知算法',
-        subtitle: '核心业务 01',
+        title: 'AI Vision Perception Algorithm',
+        subtitle: 'Core Business 01',
         color: 'blue',
-        description: '我们自研的"泰坦感知"算法模型，在极低功耗下实现了毫秒级的高精度识别。支持在复杂的工业环境、弱光环境下进行精准的数据采集与分析。',
+        description: 'Our self-developed "Titan Perception" algorithm model achieves millisecond-level high-precision recognition with extremely low power consumption. It supports precise data collection and analysis in complex industrial environments and low-light conditions.',
         features: [
-          { label: '应用场景：', value: '智慧工厂质量质检、无人机避障感知、公共安全监控。' },
-          { label: '技术亮点：', value: '轻量化Transformer架构，模型压缩率达85%，支持国产化芯片。' }
+          { label: 'Application Scenarios:', value: 'Smart factory quality inspection, drone obstacle avoidance, public safety monitoring.' },
+          { label: 'Technical Highlights:', value: 'Lightweight Transformer architecture, 85% model compression rate, supports domestic chips.' }
         ],
         image: '/img/豆包.png'
       },
       {
         id: 2,
-        title: 'UE5+IoT 数字孪生平台',
-        subtitle: '核心业务 02',
+        title: 'UE5+IoT Digital Twin Platform',
+        subtitle: 'Core Business 02',
         color: 'indigo',
-        description: '结合虚幻引擎5（UE5）的实时渲染能力与Nanite几何技术，我们能够构建支持海量并发连接、具备物理真实感的"数字城市"或"数字工厂"。',
+        description: 'Combining Unreal Engine 5 (UE5) real-time rendering capabilities with Nanite geometry technology, we can build "digital cities" or "digital factories" with massive concurrent connections and physical realism.',
         features: [
-          { label: '应用场景：', value: '城市运行中心（IOC）、大型园区智慧运维、电力能源远程巡检。' },
-          { label: '技术亮点：', value: '分布式实时渲染渲染，PB级IoT数据秒级下钻，多终端像素流推送。' }
+          { label: 'Application Scenarios:', value: 'City Operation Center (IOC), large park intelligent operation and maintenance, power energy remote inspection.' },
+          { label: 'Technical Highlights:', value: 'Distributed real-time rendering, PB-level IoT data second-level drilling, multi-terminal pixel streaming.' }
         ],
         image: '/img/豆包 (1).png'
       },
       {
         id: 3,
-        title: 'EdgeX 边缘计算平台',
-        subtitle: '核心业务 03',
+        title: 'EdgeX Edge Computing Platform',
+        subtitle: 'Core Business 03',
         color: 'green',
-        description: '基于EdgeX Foundry开源框架，我们打造了高性能、低延迟的边缘计算平台，支持百万级设备接入和实时数据处理，为企业级应用提供强大的边缘智能能力。',
+        description: 'Based on the EdgeX Foundry open-source framework, we have built a high-performance, low-latency edge computing platform that supports millions of device connections and real-time data processing, providing powerful edge intelligence capabilities for enterprise-level applications.',
         features: [
-          { label: '应用场景：', value: '智能工厂设备监控、智能交通信号控制、智能楼宇能源管理。' },
-          { label: '技术亮点：', value: '容器化部署架构，支持Kubernetes编排，毫秒级数据处理能力。' }
+          { label: 'Application Scenarios:', value: 'Smart factory equipment monitoring, intelligent traffic signal control, smart building energy management.' },
+          { label: 'Technical Highlights:', value: 'Containerized deployment architecture, supports Kubernetes orchestration, millisecond-level data processing capability.' }
         ],
         image: '/img/豆包 (2).png'
       }
@@ -77,20 +77,20 @@ export const mockData = {
     cases: [
       {
         id: 1,
-        title: '某大型制造企业智能工厂改造',
-        description: '通过AI视觉检测和边缘计算平台，实现了生产线上的实时质量检测和设备预测性维护，生产效率提升30%。',
+        title: 'Smart Factory Transformation for a Large Manufacturing Enterprise',
+        description: 'Through AI vision inspection and edge computing platform, we realized real-time quality inspection and predictive maintenance on the production line, increasing production efficiency by 30%.',
         image: '/img/豆包 (3).png'
       },
       {
         id: 2,
-        title: '智慧城市管理平台',
-        description: '基于数字孪生技术，构建了城市运行管理平台，实现了交通、能源、环境等多领域的实时监控和智能调度。',
+        title: 'Smart City Management Platform',
+        description: 'Based on digital twin technology, we built a city operation management platform that enables real-time monitoring and intelligent scheduling in multiple fields such as transportation, energy, and environment.',
         image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/case2.jpg'
       },
       {
         id: 3,
-        title: '电力行业智能巡检系统',
-        description: '利用AI视觉和无人机技术，实现了电力线路的自动巡检和故障检测，巡检效率提升80%，成本降低60%。',
+        title: 'Smart Inspection System for Power Industry',
+        description: 'Using AI vision and drone technology, we enable automatic inspection and fault detection of power lines, increasing inspection efficiency by 80% and reducing costs by 60%.',
         image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/case3.jpg'
       }
     ]
@@ -100,119 +100,119 @@ export const mockData = {
     projects: [
       {
         id: 1,
-        title: '某超大型城市"智慧大脑"运行指挥中心',
-        description: '基于数字孪生技术，实现城市万级实时传感器并发管理，助力市政管理效率提升40%。',
-        category: '智慧城市',
-        date: '2026年03月',
+        title: '"Smart Brain" Operation Command Center for a Super Large City',
+        description: 'Based on digital twin technology, realizing concurrent management of 10,000-level real-time sensors in the city, helping to improve municipal management efficiency by 40%.',
+        category: 'Smart City',
+        date: 'March 2026',
         image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/9a6c22c2d224494a81f0696eccdc987e.jpg'
       },
       {
         id: 2,
-        title: '某合资汽车品牌AI质量检测生产线',
-        description: '通过部署自研AI视觉算法，代替人工进行焊缝质检，检出率从82%提升至99.8%。',
-        category: '工业制造',
-        date: '2026年01月',
+        title: 'AI Quality Inspection Production Line for a Joint Venture Automobile Brand',
+        description: 'By deploying self-developed AI vision algorithms to replace manual weld inspection, the detection rate increased from 82% to 99.8%.',
+        category: 'Industrial Manufacturing',
+        date: 'January 2026',
         image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/3ccf1c3283884369ba80a543bfc1b226.jpg'
       },
       {
         id: 3,
-        title: '国有大行实时风控决策中台建设',
-        description: '支撑千万级QPS的实时风控反欺诈系统，平均决策延迟小于50ms。',
-        category: '金融科技',
-        date: '2025年12月',
+        title: 'Real-time Risk Control Decision-making Platform for State-owned Bank',
+        description: 'Supporting real-time risk control anti-fraud system with millions of QPS, average decision delay less than 50ms.',
+        category: 'Fintech',
+        date: 'December 2025',
         image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/f736676a69f54edcb3190f9f6a2d647c.jpg'
       },
       {
         id: 4,
-        title: '大型物流集团AGV智能调度系统',
-        description: '基于云原生架构实现的集群机器人调度，解决双11期间10倍流量冲击。',
-        category: '零售物流',
-        date: '2025年11月',
+        title: 'AGV Intelligent Scheduling System for Large Logistics Group',
+        description: 'Cluster robot scheduling based on cloud-native architecture, solving 10x traffic impact during Double 11.',
+        category: 'Retail Logistics',
+        date: 'November 2025',
         image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/940e3c85b4fa47338271676399d8d7bd.jpg'
       },
       {
         id: 5,
-        title: '某省立医院互联网医院影像云平台',
-        description: '打通全省50家基层医疗机构影像数据，AI辅助诊断肺部小结节准确率达96%。',
-        category: '医疗健康',
-        date: '2025年10月',
+        title: 'Internet Hospital Imaging Cloud Platform for a Provincial Hospital',
+        description: 'Connecting imaging data from 50 primary medical institutions across the province, AI-assisted diagnosis of lung nodules with 96% accuracy.',
+        category: 'Healthcare',
+        date: 'October 2025',
         image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/076ba4eea7f64da2ade0ddb7ed4c496e.jpg'
       },
       {
         id: 6,
-        title: '国际枢纽机场碳中和能源管控系统',
-        description: '实时监测机场各区域碳排放，通过AI调度优化暖通系统，节能率达22%。',
-        category: '智慧城市',
-        date: '2025年09月',
+        title: 'Carbon Neutral Energy Management System for International Hub Airport',
+        description: 'Real-time monitoring of carbon emissions in various airport areas, optimizing HVAC systems through AI scheduling, energy saving rate of 22%.',
+        category: 'Smart City',
+        date: 'September 2025',
         image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/27f057819ace4f4aba855c84afafdb9f.jpg'
       }
     ],
-    categories: ['全部项目', '智慧城市', '工业制造', '金融科技', '零售物流']
+    categories: ['All Projects', 'Smart City', 'Industrial Manufacturing', 'Fintech', 'Retail Logistics']
   },
   
   news: {
     news: [
       {
         id: 1,
-        title: '智创未来科技蝉联"2026年度中国数字化转型服务商50强"',
-        description: '在近日举行的中国数字化峰会上，智创未来科技凭借在AI视觉与数字孪生领域的卓越创新，再次荣膺行业Top级殊荣。这也是公司连续第三年入选该榜单...',
-        category: '公司新闻',
-        date: '2026年04月07日',
+        title: '石家庄佳诚网络技术有限公司 Ranked Among "Top 50 Digital Transformation Service Providers in China 2026"',
+        description: 'At the recent China Digital Summit, 石家庄佳诚网络技术有限公司 once again won the industry\'s top honor for its outstanding innovation in AI vision and digital twin fields. This is the company\'s third consecutive year on this list...',
+        category: 'Company News',
+        date: 'April 7, 2026',
         image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/51775e81e87a41d5b821358751172890.jpg',
         isFeatured: true
       },
       {
         id: 2,
-        title: '后云原生时代：企业如何构建高效的边缘算力架构？',
-        description: '随着边缘侧数据处理需求的爆发式增长，传统的中心云架构正面临严峻挑战。本文将深度解析边缘计算与AI模型的融合路径...',
-        category: '行业洞察',
-        date: '2026-03-25',
+        title: 'Post-Cloud Native Era: How Can Enterprises Build Efficient Edge Computing Architecture?',
+        description: 'With the explosive growth of edge-side data processing demands, traditional central cloud architecture is facing severe challenges. This article will deeply analyze the integration path of edge computing and AI models...',
+        category: 'Industry Insights',
+        date: 'March 25, 2026',
         image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/52de9594c38b4a3faab12589d3ad0c90.jpg'
       },
       {
         id: 3,
-        title: '智创未来上海第二研发中心正式投入运营',
-        description: '占地3000平米的第二研发中心落户临港自贸区，将专注深耕工业互联网领域的技术攻坚与出海业务支撑...',
-        category: '公司动态',
-        date: '2026-03-10',
+        title: '石家庄佳诚网络技术有限公司 Shanghai Second R&D Center Officially Operational',
+        description: 'The 3,000-square-meter second R&D center is located in Lingang Free Trade Zone, focusing on technological breakthroughs in the industrial internet field and supporting overseas business...',
+        category: 'Company Updates',
+        date: 'March 10, 2026',
         image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/ae2eb9b21cdf4df88535592b6b8071c3.jpg'
       },
       {
         id: 4,
-        title: '解密UE5 Nanite技术在超大规模城市孪生中的应用',
-        description: '在智慧城市项目中，如何在不牺牲精度的前提下实现海量建筑的实时渲染？我们的一线架构师为您带来独家揭秘...',
-        category: '技术专栏',
-        date: '2026-02-28',
+        title: 'Decoding UE5 Nanite Technology in Ultra-Large City Twin Applications',
+        description: 'In smart city projects, how to achieve real-time rendering of massive buildings without sacrificing precision? Our front-line architects bring you exclusive insights...',
+        category: 'Technical Column',
+        date: 'February 28, 2026',
         image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/61bd84386b864ad688ceecb4f16342ef.jpg'
       }
     ],
     categories: [
-      { name: '公司新闻', count: 12 },
-      { name: '行业白皮书', count: 5 },
-      { name: '技术攻坚', count: 28 },
-      { name: '客户访谈', count: 8 }
+      { name: 'Company News', count: 12 },
+      { name: 'Industry Whitepapers', count: 5 },
+      { name: 'Technical Breakthroughs', count: 28 },
+      { name: 'Customer Interviews', count: 8 }
     ]
   },
   
   about: {
     company: {
-      name: '智创未来科技（上海）有限公司',
-      founded: '2011年',
-      location: '上海市浦东新区张江高科技园区',
-      description: '专注于企业级数字化转型解决方案，用科技的力量创造无限可能。'
+      name: '石家庄佳诚网络技术有限公司',
+      founded: '2011',
+      location: 'Zhangjiang Hi-Tech Park, Pudong New District, Shanghai',
+      description: 'Focused on enterprise-level digital transformation solutions, creating infinite possibilities through the power of technology.'
     },
     stats: [
-      { value: '15+', label: '行业深耕年限' },
-      { value: '500+', label: '成功交付项目' },
-      { value: '120+', label: '核心软著专利' },
-      { value: '30+', label: '覆盖全球城市' }
+      { value: '15+', label: 'Years in Industry' },
+      { value: '500+', label: 'Successful Projects' },
+      { value: '120+', label: 'Core Software Patents' },
+      { value: '30+', label: 'Global Cities Covered' }
     ],
     milestones: [
-      { year: '2011', event: '公司成立，专注于企业信息化服务' },
-      { year: '2015', event: '推出首款AI视觉检测产品' },
-      { year: '2018', event: '获得国家高新技术企业认证' },
-      { year: '2020', event: '数字孪生平台正式商用' },
-      { year: '2023', event: '入选中国数字化转型服务商50强' }
+      { year: '2011', event: 'Company established, focusing on enterprise information services' },
+      { year: '2015', event: 'Launched first AI vision inspection product' },
+      { year: '2018', event: 'Obtained National High-Tech Enterprise certification' },
+      { year: '2020', event: 'Digital twin platform officially commercialized' },
+      { year: '2023', event: 'Selected into Top 50 Digital Transformation Service Providers in China' }
     ]
   }
 };

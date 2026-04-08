@@ -5,8 +5,8 @@
     <!-- Page Header -->
     <header class="pt-40 pb-20 bg-slate-50 border-b border-slate-100">
       <div class="max-w-7xl mx-auto px-4">
-        <h1 class="text-3xl sm:text-4xl font-bold mb-4">业务与技术详情</h1>
-        <p class="text-slate-500 max-w-2xl text-base sm:text-lg">依托前沿技术架构与深厚的行业know-how，我们为各行业提供可落地的技术全景。</p>
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4">Services & Technology Details</h1>
+        <p class="text-slate-500 max-w-2xl text-base sm:text-lg">Leveraging cutting-edge technology architecture and deep industry know-how, we provide implementable technology solutions for various industries.</p>
       </div>
     </header>
     <!-- 服务详情 Section -->
@@ -30,22 +30,22 @@
         </div>
       </div>
     </section>
-    <!-- 技术架构展示 (ECharts) -->
+    <!-- Technology Architecture Display (ECharts) -->
     <section class="py-24 bg-slate-900 text-white">
       <div class="max-w-7xl mx-auto px-4">
         <div class="text-center mb-16">
-          <h2 class="text-3xl font-bold mb-4 transition-all duration-300 hover:text-blue-400">全栈技术架构图</h2>
-          <p class="text-slate-400">从感知、传输、计算到展现，每一层都经过极致性能调优。</p>
+          <h2 class="text-3xl font-bold mb-4 transition-all duration-300 hover:text-blue-400">Full-Stack Technology Architecture</h2>
+          <p class="text-slate-400">From perception, transmission, computing to presentation, every layer has undergone extreme performance optimization.</p>
         </div>
         <div class="w-full h-[500px] bg-slate-800 rounded-2xl p-8 border border-slate-700 transition-all duration-500 hover:shadow-2xl" id="chart-container"></div>
       </div>
     </section>
-    <!-- 成功案例展示 -->
+    <!-- Success Case Showcase -->
     <section class="py-24 bg-slate-50">
       <div class="max-w-7xl mx-auto px-4">
         <div class="text-center mb-16">
-          <h2 class="text-3xl font-bold mb-4 transition-all duration-300 hover:text-blue-600">成功案例展示</h2>
-          <p class="text-slate-500 max-w-2xl mx-auto">我们为各行业客户提供了专业的技术解决方案，帮助他们实现数字化转型和业务增长。</p>
+          <h2 class="text-3xl font-bold mb-4 transition-all duration-300 hover:text-blue-600">Success Case Showcase</h2>
+          <p class="text-slate-500 max-w-2xl mx-auto">We have provided professional technical solutions for customers in various industries, helping them achieve digital transformation and business growth.</p>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           <div v-for="caseItem in cases" :key="caseItem.id" class="bg-white rounded-2xl overflow-hidden shadow-md transition-all duration-500 hover:shadow-xl">
@@ -55,18 +55,18 @@
             <div class="p-6">
               <h3 class="text-xl font-bold mb-3 transition-all duration-300 hover:text-blue-600">{{ caseItem.title }}</h3>
               <p class="text-slate-600 mb-4">{{ caseItem.description }}</p>
-              <router-link class="text-blue-600 font-medium hover:underline transition-all duration-300" to="/projects">查看详情 →</router-link>
+              <router-link class="text-blue-600 font-medium hover:underline transition-all duration-300" to="/projects">View Details →</router-link>
             </div>
           </div>
         </div>
       </div>
     </section>
-    <!-- 技术合作伙伴 -->
+    <!-- Technology Partners -->
     <section class="py-24 border-t border-slate-100">
       <div class="max-w-7xl mx-auto px-4">
         <div class="text-center mb-16">
-          <h2 class="text-2xl font-bold mb-4 transition-all duration-300 hover:text-blue-600">技术合作伙伴</h2>
-          <p class="text-slate-500 max-w-2xl mx-auto">我们与行业领先的技术公司建立了长期稳定的合作关系，共同推动技术创新和行业发展。</p>
+          <h2 class="text-2xl font-bold mb-4 transition-all duration-300 hover:text-blue-600">Technology Partners</h2>
+          <p class="text-slate-500 max-w-2xl mx-auto">We have established long-term and stable cooperative relationships with industry-leading technology companies to jointly promote technological innovation and industry development.</p>
         </div>
         <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8">
           <div class="flex items-center justify-center p-6 border border-slate-100 rounded-xl transition-all duration-300 hover:shadow-lg hover:-translate-y-1">
@@ -90,34 +90,34 @@
         </div>
       </div>
     </section>
-    <!-- 资质墙 Section -->
+    <!-- Certification Wall Section -->
     <section class="py-24">
       <div class="max-w-7xl mx-auto px-4 text-center">
-        <h2 class="text-2xl font-bold mb-12 transition-all duration-300 hover:text-blue-600">权威认证与资质荣誉</h2>
+        <h2 class="text-2xl font-bold mb-12 transition-all duration-300 hover:text-blue-600">Authoritative Certifications & Honors</h2>
         <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6">
           <div class="p-6 border border-slate-100 rounded-xl hover:shadow-lg transition-all duration-300 hover:-translate-y-2 text-center">
             <img alt="Award 1" class="h-16 mx-auto mb-4 transition-all duration-300 hover:scale-110 lazyload" loading="lazy" src="https://modao.cc/agent-py/media/generated_images/2026-04-07/e43551045d8c406a8e513b5e2c0cd0b0.jpg"/>
-            <div class="text-xs font-semibold text-slate-500 transition-all duration-300 hover:text-slate-900">国家高新技术企业</div>
+            <div class="text-xs font-semibold text-slate-500 transition-all duration-300 hover:text-slate-900">National High-Tech Enterprise</div>
           </div>
           <div class="p-6 border border-slate-100 rounded-xl hover:shadow-lg transition-all duration-300 hover:-translate-y-2 text-center">
             <img alt="Award 2" class="h-16 mx-auto mb-4 transition-all duration-300 hover:scale-110 lazyload" loading="lazy" src="https://modao.cc/agent-py/media/generated_images/2026-04-07/303d7731adb04485aa350331ff58d679.jpg"/>
-            <div class="text-xs font-semibold text-slate-500 transition-all duration-300 hover:text-slate-900">ISO9001认证</div>
+            <div class="text-xs font-semibold text-slate-500 transition-all duration-300 hover:text-slate-900">ISO9001 Certification</div>
           </div>
           <div class="p-6 border border-slate-100 rounded-xl hover:shadow-lg transition-all duration-300 hover:-translate-y-2 text-center">
             <img alt="Award 3" class="h-16 mx-auto mb-4 transition-all duration-300 hover:scale-110 lazyload" loading="lazy" src="https://modao.cc/agent-py/media/generated_images/2026-04-07/bf2cd8b7fcbe49a0b3bf65c32bcb1bbd.jpg"/>
-            <div class="text-xs font-semibold text-slate-500 transition-all duration-300 hover:text-slate-900">双软认证企业</div>
+            <div class="text-xs font-semibold text-slate-500 transition-all duration-300 hover:text-slate-900">Double Software Certification</div>
           </div>
           <div class="p-6 border border-slate-100 rounded-xl hover:shadow-lg transition-all duration-300 hover:-translate-y-2 text-center">
             <img alt="Award 4" class="h-16 mx-auto mb-4 transition-all duration-300 hover:scale-110 lazyload" loading="lazy" src="https://modao.cc/agent-py/media/generated_images/2026-04-07/af64ec112e9149a883b41807db183225.jpg"/>
-            <div class="text-xs font-semibold text-slate-500 transition-all duration-300 hover:text-slate-900">瞪羚企业认定</div>
+            <div class="text-xs font-semibold text-slate-500 transition-all duration-300 hover:text-slate-900">Gazelle Enterprise Certification</div>
           </div>
           <div class="p-6 border border-slate-100 rounded-xl hover:shadow-lg transition-all duration-300 hover:-translate-y-2 text-center">
             <img alt="Award 5" class="h-16 mx-auto mb-4 transition-all duration-300 hover:scale-110 lazyload" loading="lazy" src="https://modao.cc/agent-py/media/generated_images/2026-04-07/c7847398c96248c9b172e837bc712d6c.jpg"/>
-            <div class="text-xs font-semibold text-slate-500 transition-all duration-300 hover:text-slate-900">AI创新大奖</div>
+            <div class="text-xs font-semibold text-slate-500 transition-all duration-300 hover:text-slate-900">AI Innovation Award</div>
           </div>
           <div class="p-6 border border-slate-100 rounded-xl hover:shadow-lg transition-all duration-300 hover:-translate-y-2 text-center">
             <img alt="Award 6" class="h-16 mx-auto mb-4 transition-all duration-300 hover:scale-110 lazyload" loading="lazy" src="https://modao.cc/agent-py/media/generated_images/2026-04-07/1df51932b42c4f0286ba622b731728e2.jpg"/>
-            <div class="text-xs font-semibold text-slate-500 transition-all duration-300 hover:text-slate-900">上海市专精特新</div>
+            <div class="text-xs font-semibold text-slate-500 transition-all duration-300 hover:text-slate-900">Shanghai Specialized, Refined, Distinctive & Novel Enterprise</div>
           </div>
         </div>
       </div>
@@ -146,37 +146,37 @@ export default {
       solutions: [
         {
           id: 1,
-          title: 'AI 视觉感知算法',
-          subtitle: '核心业务 01',
+          title: 'AI Vision Perception Algorithm',
+          subtitle: 'Core Business 01',
           color: 'blue',
-          description: '我们自研的"泰坦感知"算法模型，在极低功耗下实现了毫秒级的高精度识别。支持在复杂的工业环境、弱光环境下进行精准的数据采集与分析。',
+          description: 'Our self-developed "Titan Perception" algorithm model achieves millisecond-level high-precision recognition with extremely low power consumption. It supports precise data collection and analysis in complex industrial environments and low-light conditions.',
           features: [
-            { label: '应用场景：', value: '智慧工厂质量质检、无人机避障感知、公共安全监控。' },
-            { label: '技术亮点：', value: '轻量化Transformer架构，模型压缩率达85%，支持国产化芯片。' }
+            { label: 'Application Scenarios: ', value: 'Smart factory quality inspection, drone obstacle avoidance perception, public security monitoring.' },
+            { label: 'Technical Highlights: ', value: 'Lightweight Transformer architecture, 85% model compression rate, support for domestic chips.' }
           ],
           image: '/img/豆包.png'
         },
         {
           id: 2,
-          title: 'UE5+IoT 数字孪生平台',
-          subtitle: '核心业务 02',
+          title: 'UE5+IoT Digital Twin Platform',
+          subtitle: 'Core Business 02',
           color: 'indigo',
-          description: '结合虚幻引擎5（UE5）的实时渲染能力与Nanite几何技术，我们能够构建支持海量并发连接、具备物理真实感的"数字城市"或"数字工厂"。',
+          description: 'Combining Unreal Engine 5 (UE5) real-time rendering capabilities with Nanite geometry technology, we can build "digital cities" or "digital factories" that support massive concurrent connections and have physical realism.',
           features: [
-            { label: '应用场景：', value: '城市运行中心（IOC）、大型园区智慧运维、电力能源远程巡检。' },
-            { label: '技术亮点：', value: '分布式实时渲染渲染，PB级IoT数据秒级下钻，多终端像素流推送。' }
+            { label: 'Application Scenarios: ', value: 'City Operations Center (IOC), large-scale park intelligent operation and maintenance, power energy remote inspection.' },
+            { label: 'Technical Highlights: ', value: 'Distributed real-time rendering, PB-level IoT data second-level drill-down, multi-terminal pixel streaming.' }
           ],
           image: '/img/豆包 (1).png'
         },
         {
           id: 3,
-          title: 'EdgeX 边缘计算平台',
-          subtitle: '核心业务 03',
+          title: 'EdgeX Edge Computing Platform',
+          subtitle: 'Core Business 03',
           color: 'green',
-          description: '基于EdgeX Foundry开源框架，我们打造了高性能、低延迟的边缘计算平台，支持百万级设备接入和实时数据处理，为企业级应用提供强大的边缘智能能力。',
+          description: 'Based on the EdgeX Foundry open-source framework, we have built a high-performance, low-latency edge computing platform that supports millions of device connections and real-time data processing, providing powerful edge intelligence capabilities for enterprise-level applications.',
           features: [
-            { label: '应用场景：', value: '智能工厂设备监控、智能交通信号控制、智能楼宇能源管理。' },
-            { label: '技术亮点：', value: '容器化部署架构，支持Kubernetes编排，毫秒级数据处理能力。' }
+            { label: 'Application Scenarios: ', value: 'Smart factory equipment monitoring, intelligent traffic signal control, smart building energy management.' },
+            { label: 'Technical Highlights: ', value: 'Containerized deployment architecture, support for Kubernetes orchestration, millisecond-level data processing capability.' }
           ],
           image: '/img/豆包 (2).png'
         }
@@ -184,20 +184,20 @@ export default {
       cases: [
         {
           id: 1,
-          title: '某大型制造企业智能工厂改造',
-          description: '通过AI视觉检测和边缘计算平台，实现了生产线上的实时质量检测和设备预测性维护，生产效率提升30%。',
+          title: 'Intelligent Factory Transformation for a Large Manufacturing Enterprise',
+          description: 'Through AI visual inspection and edge computing platform, real-time quality inspection and predictive maintenance of equipment on the production line were realized, increasing production efficiency by 30%.',
           image: '/img/豆包 (3).png'
         },
         {
           id: 2,
-          title: '智慧城市管理平台',
-          description: '基于数字孪生技术，构建了城市运行管理平台，实现了交通、能源、环境等多领域的实时监控和智能调度。',
+          title: 'Smart City Management Platform',
+          description: 'Based on digital twin technology, a city operation management platform was built, realizing real-time monitoring and intelligent scheduling in multiple fields such as transportation, energy, and environment.',
           image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/case2.jpg'
         },
         {
           id: 3,
-          title: '电力行业智能巡检系统',
-          description: '利用AI视觉和无人机技术，实现了电力线路的自动巡检和故障检测，巡检效率提升80%，成本降低60%。',
+          title: 'Intelligent Inspection System for Power Industry',
+          description: 'Using AI vision and drone technology, automatic inspection and fault detection of power lines were realized, increasing inspection efficiency by 80% and reducing costs by 60%.',
           image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/case3.jpg'
         }
       ],

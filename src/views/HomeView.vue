@@ -44,14 +44,14 @@
       </div>
       <div class="max-w-7xl mx-auto px-4 relative z-10 text-center">
         <h1 class="text-5xl lg:text-7xl font-bold text-slate-900 mb-6 leading-tight">
-          智造未来，驱动<br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">数字化全面增长</span>
+          Creating the Future, Driving<br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">Digital Growth</span>
         </h1>
         <p class="text-xl text-slate-600 max-w-2xl mx-auto mb-10 leading-relaxed">
-          作为全球领先的数字化转型服务商，我们致力于通过前沿技术，为全球企业提供AI、数字孪生及云原生全栈解决方案。
+          As a global leader in digital transformation services, we are committed to providing AI, digital twin, and cloud-native full-stack solutions to enterprises worldwide through cutting-edge technology.
         </p>
         <div class="flex flex-col sm:flex-row justify-center gap-4">
-          <router-link class="px-8 py-4 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition-all" to="/solutions">探索解决方案</router-link>
-          <router-link class="px-8 py-4 bg-white border border-slate-200 text-slate-700 rounded-lg font-semibold hover:bg-slate-50 transition-all" to="/projects">查看项目案例</router-link>
+          <router-link class="px-8 py-4 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition-all" to="/solutions">Explore Solutions</router-link>
+          <router-link class="px-8 py-4 bg-white border border-slate-200 text-slate-700 rounded-lg font-semibold hover:bg-slate-50 transition-all" to="/projects">View Case Studies</router-link>
         </div>
       </div>
     </section>
@@ -70,17 +70,20 @@
     <section class="py-24">
       <div class="max-w-7xl mx-auto px-4">
         <div class="mb-16 text-center">
-          <h2 class="text-3xl font-bold text-slate-900 mb-4">核心业务板块</h2>
-          <p class="text-slate-500 max-w-xl mx-auto">我们提供从顶层设计到落地实施的全链路数字化转型服务，助力企业构建数字化核心竞争力。</p>
+          <h2 class="text-3xl font-bold text-slate-900 mb-4">Core Business Areas</h2>
+          <p class="text-slate-500 max-w-xl mx-auto">We provide end-to-end digital transformation services from top-level design to implementation, helping enterprises build digital core competitiveness.</p>
         </div>
         <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           <div v-for="(capability, index) in homeData.capabilities" :key="index" class="group p-8 bg-white border border-slate-100 rounded-2xl hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
             <div :class="`w-14 h-14 bg-${capability.color}-50 rounded-xl flex items-center justify-center text-${capability.color}-600 mb-6 group-hover:bg-${capability.color}-600 group-hover:text-white transition-all`">
-              <iconify-icon class="text-3xl" :icon="capability.icon"></iconify-icon>
+              <svg v-if="index === 0" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="text-3xl"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10s10-4.48 10-10S17.52 2 12 2m0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8s8 3.59 8 8s-3.59 8-8 8m4.29-9.81a4.373 4.373 0 0 0-8.17-1.16A3.483 3.483 0 0 0 5 12.5C5 14.43 6.57 16 8.5 16h7.58c1.61 0 2.92-1.31 2.92-2.92c0-1.54-1.2-2.79-2.71-2.89M16 14H8.5c-.83 0-1.5-.67-1.5-1.5S7.67 11 8.5 11h.9l.49-1.05a2.377 2.377 0 0 1 4.44.63l.28 1.42H16c.55 0 1 .45 1 1s-.45 1-1 1"/></svg>
+              <svg v-else-if="index === 1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="text-3xl"><path fill="currentColor" fill-rule="evenodd" d="M5 12a7 7 0 1 1 7 7v4c6.075 0 11-4.925 11-11S18.075 1 12 1S1 5.925 1 12zm3 2.5v4H5V16H2.5v2.5H5v3h3v-3h4v-4z" clip-rule="evenodd"/></svg>
+              <svg v-else-if="index === 2" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="text-3xl"><path fill="currentColor" d="m19.21 12.04l-1.53-.11l-.3-1.5A5.484 5.484 0 0 0 12 6C9.94 6 8.08 7.14 7.12 8.96l-.5.95l-1.07.11A3.99 3.99 0 0 0 2 14c0 2.21 1.79 4 4 4h13c1.65 0 3-1.35 3-3c0-1.55-1.22-2.86-2.79-2.96" opacity="0.3"/><path fill="currentColor" d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5c0-2.64-2.05-4.78-4.65-4.96M19 18H6c-2.21 0-4-1.79-4-4c0-2.05 1.53-3.76 3.56-3.97l1.07-.11l.5-.95A5.47 5.47 0 0 1 12 6c2.62 0 4.88 1.86 5.39 4.43l.3 1.5l1.53.11A2.98 2.98 0 0 1 22 15c0 1.65-1.35 3-3 3"/></svg>
+              <svg v-else-if="index === 3" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="text-3xl"><path fill="currentColor" d="M4 18v2h4v-2zm0-4v2h10v-2zm6 4v2h4v-2zm6-4v2h4v-2zm0 4v2h4v-2zM2 22V8l5 4V8l5 4V8l5 4l1-10h3l1 10v10z"/></svg>
             </div>
             <h3 class="text-xl font-bold mb-4">{{ capability.title }}</h3>
             <p class="text-slate-500 text-sm leading-relaxed mb-6">{{ capability.description }}</p>
-            <router-link :class="`text-${capability.color}-600 text-sm font-semibold flex items-center gap-1 group-hover:gap-2 transition-all`" to="/solutions">了解更多 <iconify-icon icon="lucide:arrow-right"></iconify-icon></router-link>
+            <router-link :class="`text-${capability.color}-600 text-sm font-semibold flex items-center gap-1 group-hover:gap-2 transition-all`" to="/solutions">Learn More <iconify-icon icon="lucide:arrow-right"></iconify-icon></router-link>
           </div>
         </div>
       </div>
@@ -108,7 +111,7 @@
             <span class="text-2xl font-bold tracking-tight">智创未来<span class="text-blue-500">.</span></span>
           </div>
           <p class="text-sm leading-relaxed mb-8 max-w-xs">
-            专注于企业级数字化转型解决方案，用科技的力量创造无限可能。成立于2011年，总部位于上海。
+            Focused on enterprise-level digital transformation solutions, creating infinite possibilities through technology. Established in 2011, headquartered in Shanghai.
           </p>
           <div class="flex gap-4">
             <a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-600 transition-colors" href="#">
@@ -123,50 +126,50 @@
           </div>
         </div>
         <div>
-          <h5 class="text-white font-bold mb-6">核心业务</h5>
+          <h5 class="text-white font-bold mb-6">Core Business</h5>
           <ul class="space-y-4 text-sm">
-            <li><router-link class="hover:text-white transition-colors" to="/solutions">AI 视觉方案</router-link></li>
-            <li><router-link class="hover:text-white transition-colors" to="/solutions">数字孪生平台</router-link></li>
-            <li><router-link class="hover:text-white transition-colors" to="/solutions">云原生技术</router-link></li>
-            <li><router-link class="hover:text-white transition-colors" to="/solutions">工业互联网</router-link></li>
+            <li><router-link class="hover:text-white transition-colors" to="/solutions">AI Vision Solutions</router-link></li>
+            <li><router-link class="hover:text-white transition-colors" to="/solutions">Digital Twin Platform</router-link></li>
+            <li><router-link class="hover:text-white transition-colors" to="/solutions">Cloud-Native Technology</router-link></li>
+            <li><router-link class="hover:text-white transition-colors" to="/solutions">Industrial Internet</router-link></li>
           </ul>
         </div>
         <div>
-          <h5 class="text-white font-bold mb-6">公司信息</h5>
+          <h5 class="text-white font-bold mb-6">Company Info</h5>
           <ul class="space-y-4 text-sm">
-            <li><router-link class="hover:text-white transition-colors" to="/about">关于我们</router-link></li>
-            <li><router-link class="hover:text-white transition-colors" to="/projects">案例中心</router-link></li>
-            <li><router-link class="hover:text-white transition-colors" to="/news">新闻动态</router-link></li>
-            <li><router-link class="hover:text-white transition-colors" to="/contact">联系方式</router-link></li>
+            <li><router-link class="hover:text-white transition-colors" to="/about">About Us</router-link></li>
+            <li><router-link class="hover:text-white transition-colors" to="/projects">Case Studies</router-link></li>
+            <li><router-link class="hover:text-white transition-colors" to="/news">News & Updates</router-link></li>
+            <li><router-link class="hover:text-white transition-colors" to="/contact">Contact Us</router-link></li>
           </ul>
         </div>
         <div>
-          <h5 class="text-white font-bold mb-6">联系我们</h5>
+          <h5 class="text-white font-bold mb-6">Contact Us</h5>
           <p class="text-sm leading-loose mb-4">
-            上海市浦东新区张江高科技园区<br/>
-            创新大厦 A座 2401室
+            Zhangjiang Hi-Tech Park, Pudong New District, Shanghai<br/>
+            Innovation Building, Block A, Room 2401
           </p>
-          <p class="text-sm">电话: 400-888-9999</p>
-          <p class="text-sm">邮箱: info@zcwl.com</p>
+          <p class="text-sm">Phone: 400-888-9999</p>
+          <p class="text-sm">Email: info@zcwl.com</p>
         </div>
       </div>
       <div class="max-w-7xl mx-auto px-4 mt-20 pt-8 border-t border-slate-800 text-xs flex flex-col md:flex-row justify-between items-center gap-4">
-        <p>© 2026 智创未来科技（上海）有限公司 版权所有 沪ICP备12345678号</p>
+        <p>© 2026 智创未来科技（上海）有限公司 All Rights Reserved. Shanghai ICP No. 12345678</p>
         <div class="flex gap-6">
-          <a class="hover:text-white transition-colors" href="#">隐私政策</a>
-          <a class="hover:text-white transition-colors" href="#">服务条款</a>
+          <a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+          <a class="hover:text-white transition-colors" href="#">Terms of Service</a>
         </div>
       </div>
     </footer>
-    <!-- 悬浮工具 -->
+    <!-- Floating Tools -->
     <div class="fixed bottom-8 right-8 flex flex-col gap-3 z-50">
       <router-link class="w-12 h-12 bg-white shadow-xl rounded-full flex items-center justify-center text-slate-700 hover:bg-blue-600 hover:text-white transition-all group" to="/contact">
         <iconify-icon class="text-2xl" icon="ri:wechat-fill"></iconify-icon>
-        <span class="absolute right-14 bg-slate-900 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 whitespace-nowrap">微信咨询</span>
+        <span class="absolute right-14 bg-slate-900 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 whitespace-nowrap">WeChat Consultation</span>
       </router-link>
       <a class="w-12 h-12 bg-blue-600 shadow-xl rounded-full flex items-center justify-center text-white hover:bg-blue-700 transition-all group" href="tel:4008889999">
         <iconify-icon class="text-2xl" icon="ri:phone-fill"></iconify-icon>
-        <span class="absolute right-14 bg-slate-900 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 whitespace-nowrap">电话联系</span>
+        <span class="absolute right-14 bg-slate-900 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 whitespace-nowrap">Call Us</span>
       </a>
     </div>
   </div>
@@ -186,34 +189,34 @@ export default {
       interval: null,
       homeData: {
         stats: [
-          { value: '15+', label: '行业深耕年限' },
-          { value: '500+', label: '成功交付项目' },
-          { value: '120+', label: '核心软著专利' },
-          { value: '30+', label: '覆盖全球城市' }
+          { value: '15+', label: 'Years in Industry' },
+          { value: '500+', label: 'Successful Projects' },
+          { value: '120+', label: 'Core Patents' },
+          { value: '30+', label: 'Global Cities' }
         ],
         capabilities: [
           {
             icon: 'hugeicons:ai-cloud',
-            title: 'AI 视觉算法',
-            description: '基于深度学习的高性能计算机视觉方案，支持实时目标检测、多目标跟踪及复杂场景识别。',
+            title: 'AI Vision Algorithms',
+            description: 'High-performance computer vision solutions based on deep learning, supporting real-time object detection, multi-object tracking, and complex scene recognition.',
             color: 'blue'
           },
           {
             icon: 'hugeicons:cube-01',
-            title: '数字孪生系统',
-            description: '融合UE5渲染引擎与实时IoT数据，构建厘米级精度的数字化三维空间模型，实现可视化监控。',
+            title: 'Digital Twin System',
+            description: 'Integrating UE5 rendering engine with real-time IoT data to build centimeter-level precision digital 3D spatial models for visual monitoring.',
             color: 'indigo'
           },
           {
             icon: 'hugeicons:cloud-server',
-            title: '云原生架构',
-            description: '采用微服务、容器化及DevOps流程，为企业应用提供高可用、弹性伸缩的底层技术支撑。',
+            title: 'Cloud-Native Architecture',
+            description: 'Adopting microservices, containerization, and DevOps processes to provide high-availability and elastic scalability for enterprise applications.',
             color: 'cyan'
           },
           {
             icon: 'hugeicons:factory',
-            title: '工业互联网',
-            description: '打通生产现场与管理端，通过数据分析优化生产流程，降低企业运营成本，提升效率。',
+            title: 'Industrial Internet',
+            description: 'Connecting production sites with management systems, optimizing production processes through data analysis, reducing operational costs, and improving efficiency.',
             color: 'emerald'
           }
         ]

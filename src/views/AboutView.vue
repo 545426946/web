@@ -5,9 +5,9 @@
     <!-- Header Section -->
     <section class="pt-40 pb-20 bg-slate-50 overflow-hidden relative">
       <div class="max-w-7xl mx-auto px-4 relative z-10">
-        <h1 class="text-5xl font-bold mb-8 italic">专注科技，<br/>不止于解决问题。</h1>
+        <h1 class="text-5xl font-bold mb-8 italic">Focus on Technology,<br/>Beyond Problem-Solving.</h1>
         <p class="text-xl text-slate-500 max-w-2xl leading-relaxed">
-          我们不只是一家技术公司，我们是企业在不确定性时代中最可靠的合作伙伴。通过数字化手段，我们重新定义生产关系，创造社会价值。
+          We are not just a technology company; we are the most reliable partner for businesses in an era of uncertainty. Through digital means, we redefine production relationships and create social value.
         </p>
       </div>
       <div class="absolute right-0 top-0 w-1/3 h-full opacity-5 pointer-events-none">
@@ -18,17 +18,17 @@
     <section class="py-24">
       <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-16 items-center">
         <div class="space-y-6">
-          <h2 class="text-3xl font-bold">企业愿景与使命</h2>
+          <h2 class="text-3xl font-bold">Corporate Vision & Mission</h2>
           <div class="p-6 border-l-4 border-blue-600 bg-blue-50/50">
-            <h4 class="font-bold mb-2">愿景：Vision</h4>
-            <p class="text-slate-600 text-sm">成为全球最受尊敬的数字化转型赋能者。</p>
+            <h4 class="font-bold mb-2">Vision</h4>
+            <p class="text-slate-600 text-sm">To become the world's most respected enabler of digital transformation.</p>
           </div>
           <div class="p-6 border-l-4 border-slate-900 bg-slate-50">
-            <h4 class="font-bold mb-2">使命：Mission</h4>
-            <p class="text-slate-600 text-sm">用创新的数字化技术，消除信息不对称，推动产业智能化升级。</p>
+            <h4 class="font-bold mb-2">Mission</h4>
+            <p class="text-slate-600 text-sm">To eliminate information asymmetry and drive industrial intelligence upgrading through innovative digital technology.</p>
           </div>
           <p class="text-slate-500 leading-relaxed pt-4">
-            自2011年成立以来，智创未来科技始终站在科技浪潮的最前沿。从最初的移动互联网开发，到如今深耕AI、云计算与数字孪生，我们始终坚持“极客精神”与“客户第一”。
+            Since its establishment in 2011, 智创未来科技 has always been at the forefront of technological trends. From initial mobile internet development to today's deep focus on AI, cloud computing, and digital twins, we have consistently upheld the "geek spirit" and "customer first" principle.
           </p>
         </div>
         <div class="rounded-3xl overflow-hidden aspect-square border border-slate-100 p-4">
@@ -36,10 +36,10 @@
         </div>
       </div>
     </section>
-    <!-- Timeline 发展历程 -->
+    <!-- Timeline Development History -->
     <section class="py-24 bg-slate-50">
       <div class="max-w-5xl mx-auto px-4">
-        <h2 class="text-3xl font-bold text-center mb-16">发展历程</h2>
+        <h2 class="text-3xl font-bold text-center mb-16">Development History</h2>
         <div class="space-y-12 relative before:absolute before:w-px before:h-full before:bg-slate-200 before:left-8 md:before:left-1/2">
           <!-- 2026 -->
           <div class="relative flex flex-col md:flex-row items-center gap-8 group">
@@ -48,8 +48,8 @@
             </div>
             <div class="absolute left-8 md:static w-4 h-4 rounded-full bg-blue-600 border-4 border-white z-10"></div>
             <div class="flex-1 pl-16 md:pl-12">
-              <h4 class="text-xl font-bold mb-2 group-hover:text-blue-600 transition-colors">发布“泰坦感知”AI算法平台 2.0</h4>
-              <p class="text-slate-500 text-sm">全面支持国产化算力加速，突破亿级参数实时处理瓶颈。</p>
+              <h4 class="text-xl font-bold mb-2 group-hover:text-blue-600 transition-colors">Launched "Titan Perception" AI Algorithm Platform 2.0</h4>
+              <p class="text-slate-500 text-sm">Fully supports domestic computing acceleration, breaking through the bottleneck of real-time processing of 100 million parameters.</p>
             </div>
           </div>
           <!-- 2023 -->
@@ -59,8 +59,8 @@
             </div>
             <div class="absolute left-8 md:static w-4 h-4 rounded-full bg-slate-900 border-4 border-white z-10"></div>
             <div class="flex-1 text-left md:text-right pr-0 md:pr-12 pl-16 md:pl-0">
-              <h4 class="text-xl font-bold mb-2 group-hover:text-blue-600 transition-colors">进军数字孪生与元宇宙工业应用</h4>
-              <p class="text-slate-500 text-sm">与虚幻引擎官方达成战略合作，交付首个大型城市级孪生平台。</p>
+              <h4 class="text-xl font-bold mb-2 group-hover:text-blue-600 transition-colors">Entered Digital Twin and Metaverse Industrial Applications</h4>
+              <p class="text-slate-500 text-sm">Established strategic cooperation with Unreal Engine, delivered the first large-scale city-level twin platform.</p>
             </div>
           </div>
           <!-- 2018 -->
@@ -70,8 +70,8 @@
             </div>
             <div class="absolute left-8 md:static w-4 h-4 rounded-full bg-slate-400 border-4 border-white z-10"></div>
             <div class="flex-1 pl-16 md:pl-12">
-              <h4 class="text-xl font-bold mb-2 group-hover:text-blue-600 transition-colors">获得B轮 3.5 亿元融资</h4>
-              <p class="text-slate-500 text-sm">成立AI实验室与云计算研发中心，全面转向产业智能化。</p>
+              <h4 class="text-xl font-bold mb-2 group-hover:text-blue-600 transition-colors">Secured Series B Funding of 350 Million Yuan</h4>
+              <p class="text-slate-500 text-sm">Established AI laboratory and cloud computing R&D center, fully transitioning to industrial intelligence.</p>
             </div>
           </div>
           <!-- 2011 -->
@@ -81,19 +81,19 @@
             </div>
             <div class="absolute left-8 md:static w-4 h-4 rounded-full bg-slate-300 border-4 border-white z-10"></div>
             <div class="flex-1 text-left md:text-right pr-0 md:pr-12 pl-16 md:pl-0">
-              <h4 class="text-xl font-bold mb-2 group-hover:text-blue-600 transition-colors">智创未来科技在沪正式成立</h4>
-              <p class="text-slate-500 text-sm">3位核心创始人从实验室起家，开启数字化探索之旅。</p>
+              <h4 class="text-xl font-bold mb-2 group-hover:text-blue-600 transition-colors">智创未来科技 Officially Established in Shanghai</h4>
+              <p class="text-slate-500 text-sm">Three core founders started from the laboratory, embarking on a digital exploration journey.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
-    <!-- 团队介绍 -->
+    <!-- Team Introduction -->
     <section class="py-24">
       <div class="max-w-7xl mx-auto px-4">
         <div class="mb-16 text-center">
-          <h2 class="text-3xl font-bold mb-4">专家团队</h2>
-          <p class="text-slate-500 max-w-xl mx-auto">汇聚全球顶尖院校与行业大厂背景的技术领军人物。</p>
+          <h2 class="text-3xl font-bold mb-4">Expert Team</h2>
+          <p class="text-slate-500 max-w-xl mx-auto">Bringing together technology leaders with backgrounds from top global universities and industry giants.</p>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           <!-- Team 1 -->
@@ -104,9 +104,9 @@
                 <iconify-icon icon="ri:linkedin-fill"></iconify-icon>
               </div>
             </div>
-            <h4 class="text-xl font-bold">陈志强</h4>
+            <h4 class="text-xl font-bold">Chen Zhiqiang</h4>
             <p class="text-blue-600 text-sm font-semibold mb-4 uppercase tracking-widest">Founder &amp; CEO</p>
-            <p class="text-slate-400 text-xs px-4">原某国际大厂首席架构师，20年数字化转型经验。</p>
+            <p class="text-slate-400 text-xs px-4">Former chief architect at an international tech giant with 20 years of digital transformation experience.</p>
           </div>
           <!-- Team 2 -->
           <div class="text-center group">
@@ -118,7 +118,7 @@
             </div>
             <h4 class="text-xl font-bold">Sarah Wang</h4>
             <p class="text-blue-600 text-sm font-semibold mb-4 uppercase tracking-widest">CTO</p>
-            <p class="text-slate-400 text-xs px-4">麻省理工学院博士，主攻AI深度学习与边缘计算。</p>
+            <p class="text-slate-400 text-xs px-4">PhD from MIT, specializing in AI deep learning and edge computing.</p>
           </div>
           <!-- Team 3 -->
           <div class="text-center group">
@@ -128,9 +128,9 @@
                 <iconify-icon icon="ri:linkedin-fill"></iconify-icon>
               </div>
             </div>
-            <h4 class="text-xl font-bold">李佳茗</h4>
+            <h4 class="text-xl font-bold">Li Jiaming</h4>
             <p class="text-blue-600 text-sm font-semibold mb-4 uppercase tracking-widest">COO</p>
-            <p class="text-slate-400 text-xs px-4">曾任跨国咨询公司合伙人，擅长商业模型优化与交付管理。</p>
+            <p class="text-slate-400 text-xs px-4">Former partner at a multinational consulting firm, specialized in business model optimization and delivery management.</p>
           </div>
           <!-- Team 4 -->
           <div class="text-center group">
@@ -141,8 +141,8 @@
               </div>
             </div>
             <h4 class="text-xl font-bold">Dr. David Miller</h4>
-            <p class="text-blue-600 text-sm font-semibold mb-4 uppercase tracking-widest">首席科学家</p>
-            <p class="text-slate-400 text-xs px-4">斯坦福数字孪生实验室核心成员，IEEE Fellow。</p>
+            <p class="text-blue-600 text-sm font-semibold mb-4 uppercase tracking-widest">Chief Scientist</p>
+            <p class="text-slate-400 text-xs px-4">Core member of Stanford Digital Twin Lab, IEEE Fellow.</p>
           </div>
         </div>
       </div>
@@ -150,7 +150,7 @@
     <!-- Footer -->
     <footer class="bg-slate-900 text-slate-300 py-12 mt-24">
       <div class="max-w-7xl mx-auto px-4 text-center">
-        <p class="text-sm font-medium">关于智创未来的更多信息，欢迎 <router-link class="text-blue-500 hover:underline" to="/contact">联系我们</router-link></p>
+        <p class="text-sm font-medium">For more information about 智创未来, please <router-link class="text-blue-500 hover:underline" to="/contact">contact us</router-link></p>
       </div>
     </footer>
   </div>

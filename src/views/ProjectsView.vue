@@ -2,15 +2,15 @@
   <div class="bg-slate-50 text-slate-900">
     <!-- 导航栏 -->
     <Navbar />
-    <!-- 页面标题 -->
+    <!-- Page Title -->
     <header class="pt-40 pb-16 bg-white">
       <div class="max-w-7xl mx-auto px-4">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div>
-            <h1 class="text-4xl font-bold mb-4">案例中心</h1>
-            <p class="text-slate-500">通过真实案例，了解我们如何助力企业突破增长极限。</p>
+            <h1 class="text-4xl font-bold mb-4">Case Studies</h1>
+            <p class="text-slate-500">Through real cases, understand how we help enterprises break through growth limits.</p>
           </div>
-          <!-- 筛选器 -->
+          <!-- Filter -->
           <div class="flex flex-wrap gap-2">
             <button v-for="category in categories" :key="category" @click="selectCategory(category)" :class="selectedCategory === category ? 'px-5 py-2 rounded-full bg-blue-600 text-white text-sm font-medium' : 'px-5 py-2 rounded-full bg-white border border-slate-200 text-slate-600 text-sm font-medium hover:border-blue-600 hover:text-blue-600 transition-all'">
               {{ category }}
@@ -33,21 +33,21 @@
               <p class="text-slate-500 text-sm leading-relaxed mb-6 line-clamp-2">{{ project.description }}</p>
               <div class="flex items-center justify-between">
                 <span class="text-slate-400 text-xs">{{ project.date }}</span>
-                <span class="text-blue-600 text-sm font-bold flex items-center gap-1 group-hover:gap-2 transition-all">查看详情 <iconify-icon icon="lucide:arrow-right"></iconify-icon></span>
+                <span class="text-blue-600 text-sm font-bold flex items-center gap-1 group-hover:gap-2 transition-all">View Details <iconify-icon icon="lucide:arrow-right"></iconify-icon></span>
               </div>
             </div>
           </router-link>
         </div>
-        <!-- 加载更多 -->
+        <!-- Load More -->
         <div class="mt-16 text-center">
-          <button class="px-8 py-3 border border-slate-200 text-slate-700 rounded-lg hover:bg-slate-100 transition-all font-semibold">加载更多案例</button>
+          <button class="px-8 py-3 border border-slate-200 text-slate-700 rounded-lg hover:bg-slate-100 transition-all font-semibold">Load More Cases</button>
         </div>
       </div>
     </section>
-    <!-- 页脚 -->
+    <!-- Footer -->
     <footer class="bg-white py-12 border-t border-slate-100">
       <div class="max-w-7xl mx-auto px-4 text-center">
-        <p class="text-slate-400 text-sm font-medium">© 2026 智创未来科技. 每一个案例都是对未来的承诺.</p>
+        <p class="text-slate-400 text-sm font-medium">© 2026 智创未来科技. Every case is a commitment to the future.</p>
       </div>
     </footer>
   </div>
@@ -67,55 +67,55 @@ export default {
       projects: [
         {
           id: 1,
-          title: '某超大型城市"智慧大脑"运行指挥中心',
-          description: '基于数字孪生技术，实现城市万级实时传感器并发管理，助力市政管理效率提升40%。',
-          category: '智慧城市',
-          date: '2026年03月',
+          title: '"Smart Brain" Operation Command Center for a Super Large City',
+          description: 'Based on digital twin technology, realizing concurrent management of 10,000-level real-time sensors in the city, helping to improve municipal management efficiency by 40%.',
+          category: 'Smart City',
+          date: 'March 2026',
           image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/9a6c22c2d224494a81f0696eccdc987e.jpg'
         },
         {
           id: 2,
-          title: '某合资汽车品牌AI质量检测生产线',
-          description: '通过部署自研AI视觉算法，代替人工进行焊缝质检，检出率从82%提升至99.8%。',
-          category: '工业制造',
-          date: '2026年01月',
+          title: 'AI Quality Inspection Production Line for a Joint Venture Automobile Brand',
+          description: 'By deploying self-developed AI vision algorithms to replace manual weld inspection, the detection rate increased from 82% to 99.8%.',
+          category: 'Industrial Manufacturing',
+          date: 'January 2026',
           image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/3ccf1c3283884369ba80a543bfc1b226.jpg'
         },
         {
           id: 3,
-          title: '国有大行实时风控决策中台建设',
-          description: '支撑千万级QPS的实时风控反欺诈系统，平均决策延迟小于50ms。',
-          category: '金融科技',
-          date: '2025年12月',
+          title: 'Real-time Risk Control Decision-making Platform for State-owned Bank',
+          description: 'Supporting real-time risk control anti-fraud system with millions of QPS, average decision delay less than 50ms.',
+          category: 'Fintech',
+          date: 'December 2025',
           image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/f736676a69f54edcb3190f9f6a2d647c.jpg'
         },
         {
           id: 4,
-          title: '大型物流集团AGV智能调度系统',
-          description: '基于云原生架构实现的集群机器人调度，解决双11期间10倍流量冲击。',
-          category: '零售物流',
-          date: '2025年11月',
+          title: 'AGV Intelligent Scheduling System for Large Logistics Group',
+          description: 'Cluster robot scheduling based on cloud-native architecture, solving 10x traffic impact during Double 11.',
+          category: 'Retail Logistics',
+          date: 'November 2025',
           image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/940e3c85b4fa47338271676399d8d7bd.jpg'
         },
         {
           id: 5,
-          title: '某省立医院互联网医院影像云平台',
-          description: '打通全省50家基层医疗机构影像数据，AI辅助诊断肺部小结节准确率达96%。',
-          category: '医疗健康',
-          date: '2025年10月',
+          title: 'Internet Hospital Imaging Cloud Platform for a Provincial Hospital',
+          description: 'Connecting imaging data from 50 primary medical institutions across the province, AI-assisted diagnosis of lung nodules with 96% accuracy.',
+          category: 'Healthcare',
+          date: 'October 2025',
           image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/076ba4eea7f64da2ade0ddb7ed4c496e.jpg'
         },
         {
           id: 6,
-          title: '国际枢纽机场碳中和能源管控系统',
-          description: '实时监测机场各区域碳排放，通过AI调度优化暖通系统，节能率达22%。',
-          category: '智慧城市',
-          date: '2025年09月',
+          title: 'Carbon Neutral Energy Management System for International Hub Airport',
+          description: 'Real-time monitoring of carbon emissions in various airport areas, optimizing HVAC systems through AI scheduling, energy saving rate of 22%.',
+          category: 'Smart City',
+          date: 'September 2025',
           image: 'https://modao.cc/agent-py/media/generated_images/2026-04-07/27f057819ace4f4aba855c84afafdb9f.jpg'
         }
       ],
-      categories: ['全部项目', '智慧城市', '工业制造', '金融科技', '零售物流'],
-      selectedCategory: '全部项目',
+      categories: ['All Projects', 'Smart City', 'Industrial Manufacturing', 'Fintech', 'Retail Logistics'],
+      selectedCategory: 'All Projects',
       loading: true,
       error: null
     }
