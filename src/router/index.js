@@ -39,7 +39,11 @@ const router = createRouter({
       name: 'caseDetail',
       component: () => import('../views/CaseDetailView.vue')
     }
-  ]
+  ],
+  scrollBehavior() {
+    // 始终滚动到顶部
+    return { top: 0 }
+  }
 })
 
 export default router

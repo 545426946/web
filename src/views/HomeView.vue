@@ -175,14 +175,10 @@
     </footer>
     <!-- Floating Tools -->
     <div class="fixed bottom-8 right-8 flex flex-col gap-3 z-50">
-      <router-link class="w-12 h-12 bg-white shadow-xl rounded-full flex items-center justify-center text-slate-700 hover:bg-blue-600 hover:text-white transition-all group" to="/contact">
-        <iconify-icon class="text-2xl" icon="ri:wechat-fill"></iconify-icon>
-        <span class="absolute right-14 bg-slate-900 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 whitespace-nowrap">WeChat Consultation</span>
-      </router-link>
-      <a class="w-12 h-12 bg-blue-600 shadow-xl rounded-full flex items-center justify-center text-white hover:bg-blue-700 transition-all group" href="tel:4008889999">
+      <router-link class="w-12 h-12 bg-blue-600 shadow-xl rounded-full flex items-center justify-center text-white hover:bg-blue-700 transition-all group" to="/contact">
         <iconify-icon class="text-2xl" icon="ri:phone-fill"></iconify-icon>
-        <span class="absolute right-14 bg-slate-900 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 whitespace-nowrap">Call Us</span>
-      </a>
+        <span class="absolute right-14 bg-slate-900 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 whitespace-nowrap">Consultation</span>
+      </router-link>
     </div>
   </div>
 </template>

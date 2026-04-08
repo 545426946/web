@@ -40,11 +40,11 @@
             </div>
           </div>
           <!-- Pagination -->
-          <div class="pt-12 flex justify-center gap-2">
-            <button class="w-10 h-10 flex items-center justify-center rounded-lg bg-slate-100 text-slate-400">1</button>
-            <button class="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-100 transition-all">2</button>
-            <button class="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-100 transition-all">3</button>
-            <button class="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-100 transition-all">
+          <div class="pt-12 flex justify-center gap-3">
+            <button class="w-12 h-12 flex items-center justify-center rounded-full bg-blue-600 text-white font-semibold">1</button>
+            <button class="w-12 h-12 flex items-center justify-center rounded-full border border-slate-200 text-slate-700 hover:bg-slate-50 transition-all">2</button>
+            <button class="w-12 h-12 flex items-center justify-center rounded-full border border-slate-200 text-slate-700 hover:bg-slate-50 transition-all">3</button>
+            <button class="w-12 h-12 flex items-center justify-center rounded-full border border-slate-200 text-slate-700 hover:bg-slate-50 transition-all">
               <iconify-icon icon="lucide:chevron-right"></iconify-icon>
             </button>
           </div>
