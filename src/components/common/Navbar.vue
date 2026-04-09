@@ -18,10 +18,22 @@
         </div>
         <!-- 移动端菜单按钮 -->
         <div class="md:hidden">
-          <button class="text-slate-900 focus:outline-none">
-            <iconify-icon class="text-2xl" icon="lucide:menu"></iconify-icon>
+          <button @click="toggleMenu" class="text-slate-900 focus:outline-none p-2 hover:bg-slate-100 rounded-lg transition-colors">
+            <iconify-icon v-if="!isMenuOpen" class="text-2xl" icon="lucide:menu"></iconify-icon>
+            <iconify-icon v-else class="text-2xl" icon="lucide:x"></iconify-icon>
           </button>
         </div>
+      </div>
+    </div>
+    <!-- 移动端菜单 -->
+    <div v-show="isMenuOpen" class="md:hidden bg-white border-t border-slate-100">
+      <div class="px-4 py-4 space-y-3">
+        <router-link @click="closeMenu" class="block px-4 py-3 text-slate-700 hover:bg-slate-50 hover:text-blue-600 rounded-lg transition-colors font-medium" to="/">Home</router-link>
+        <router-link @click="closeMenu" class="block px-4 py-3 text-slate-700 hover:bg-slate-50 hover:text-blue-600 rounded-lg transition-colors font-medium" to="/solutions">Services & Technology</router-link>
+        <router-link @click="closeMenu" class="block px-4 py-3 text-slate-700 hover:bg-slate-50 hover:text-blue-600 rounded-lg transition-colors font-medium" to="/projects">Case Studies</router-link>
+        <router-link @click="closeMenu" class="block px-4 py-3 text-slate-700 hover:bg-slate-50 hover:text-blue-600 rounded-lg transition-colors font-medium" to="/about">About Us</router-link>
+        <router-link @click="closeMenu" class="block px-4 py-3 text-slate-700 hover:bg-slate-50 hover:text-blue-600 rounded-lg transition-colors font-medium" to="/news">News & Insights</router-link>
+        <router-link @click="closeMenu" class="block px-4 py-3 bg-slate-900 text-white text-center rounded-lg font-semibold mt-4" to="/contact">Contact Us</router-link>
       </div>
     </div>
   </nav>
@@ -29,6 +41,19 @@
 
 <script>
 export default {
-  name: 'Navbar'
+  name: 'Navbar',
+  data() {
+    return {
+      isMenuOpen: false
+    }
+  },
+  methods: {
+    toggleMenu() {
+      this.isMenuOpen = !this.isMenuOpen
+    },
+    closeMenu() {
+      this.isMenuOpen = false
+    }
+  }
 }
 </script>
